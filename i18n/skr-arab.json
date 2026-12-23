@@ -1,0 +1,25 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"lookupuser": "ورتݨ آلا معلومات ڳولو",
+	"lookupuser-desc": "ورتن آلے بارے [[Special:LookupUser|معلومات گھنو]] جیویں ای میل پتہ تے شناخت",
+	"lookupuser-intro": "اوں ورتن آلے دیاں ترجیحاں ݙیکھݨ کیتے ورتن آلا ناں درج کرو۔ ای میل پتہ وی ورتیا ونڄ سڳدا ہے، اتے اوہ ای میل ورتݨ آلے سارے اکاؤنٹ ݙکھا ݙیسی۔",
+	"lookupuser-nonexistent": "غلطی: ورتن آلا موجود کائنی",
+	"lookupuser-authenticated": "$1 تے تصدیق شدہ",
+	"lookupuser-not-authenticated": "تصدیق شدہ کائنی",
+	"lookupuser-id": "ورتن آلا شناخت: <code>#$1</code>",
+	"lookupuser-email": "ای میل: [[Special:EmailUser/$2|$1]]",
+	"lookupuser-no-email": "ݙتا کائنی ڳیا",
+	"lookupuser-realname": "اصل ناں: $1",
+	"lookupuser-registration": "رجسٹریشن تریخ: $1",
+	"lookupuser-no-registration": "ریکارڈ کائنی",
+	"lookupuser-touched": "ورتن آلا ریکارڈ آخری واری چھویا ڳیا: $1",
+	"lookupuser-info-authenticated": "ای میل تصدیق: $1",
+	"lookupuser-useroptions": "ورتن آلا اختیارات:",
+	"lookupuser-foundmoreusers": "ہک توں ودھ ورتن آلے لبھے:",
+	"right-lookupuser": "ورتن آلیاں دیاں ترجیحاں ݙیکھو",
+	"action-lookupuser": "ورتن آلا ترجیحاں ݙیکھو"
+}
